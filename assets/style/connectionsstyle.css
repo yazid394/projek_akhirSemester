@@ -1,0 +1,138 @@
+body {
+	margin: 0;
+	background-color: #2D3436;
+}
+
+#navbar {
+	position: flex;
+	width: 100%;
+	color: white;
+	background-color: black;
+	height: 60px;
+	display: flex;
+	top: 0;
+	box-sizing: border-box;
+	z-index: 1000;
+	align-items: center;
+	justify-content: space-between;
+	padding-right: 10px;
+}
+
+.nav-links {
+	display: flex;
+	gap: 3px;
+}
+
+.nav-links a {
+	color: #f4f4f9;
+	text-decoration: none;
+	font-family: arial;
+	background-color: grey;
+	padding: 8px 20px;
+	
+}
+
+.nav-links a:hover {
+	background-color: white;
+	color: grey;
+	transition: background-color 0.3s ease-in-out;
+	border-radius: 5px;
+}
+
+.nav-icon {
+	color: white;
+	text-shadow: 0 0 7px #fff 0 0 21px #ff00de;
+	margin-left: 10px;
+	font-size: 21px;
+	font-weight: bold;
+	background-color: grey;
+	border-radius: 50%;
+	transition: 300ms;
+	text-decoration: none;
+}
+
+.nav-icon:hover {
+	background-color: white;
+	color: grey;
+}
+
+.card {
+	width: auto;
+	border: 1px solid #ddd;
+	border-radius: 10px;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+	text-align: center;
+	margin: 10px;
+	overflow: hidden;
+	background-color: #465E3F;
+}
+
+.card:hover {
+	background-color: #726E6D;
+	color: grey;
+}
+
+.card-img {
+	width: 100%;
+	height: 100px;
+	object-fit: cover;
+	padding: 15px;
+	align-items: center;
+}
+
+.card-btn {
+	background-color: #007bff;
+	color: white;
+	border: none;
+	padding: 10px 15px;
+	border-radius: 5px;
+	cursor: pointer;
+	margin: 10px 0 15px;
+}
+
+.card-btn:hover {
+	transition: background-color 0.3s ease-in-out;
+	background-color: #81ECEC;
+	color: grey;
+}
+
+.card-title {
+	font-family: arial;
+	margin: 10px 0 5px;
+	color: white;
+}
+
+.card-subtitle {
+	font-size: 10px;
+	padding: 0 10px;
+	color: white;
+	margin: 15px;
+}
+
+#all {
+	display: flex;
+	margin-left: auto;
+	margin-right: auto;
+	justify-content: center;
+	padding: 10px;
+}
+
+#all img {
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+}
+
+#footer {
+	height: 0px;
+	width: 100%;
+	background-color: #81ECEC;
+	color: white;
+	margin-top: 11.1%;
+}
+
+#footer p {
+	font-family: arial;
+	text-align: center;
+	padding-top: 20px;
+}

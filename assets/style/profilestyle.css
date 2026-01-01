@@ -1,0 +1,128 @@
+body {
+	margin: 0;
+	background-color: #2D3436;
+}
+
+#navbar {
+	position: flex;
+	width: 100%;
+	color: white;
+	background-color: black;
+	height: 60px;
+	display: flex;
+	top: 0;
+	box-sizing: border-box;
+	z-index: 1000;
+	align-items: center;
+	justify-content: space-between;
+	padding-right: 10px;
+}
+
+.nav-links {
+	display: flex;
+	gap: 3px;
+}
+
+.nav-links a {
+	color: #f4f4f9;
+	text-decoration: none;
+	font-family: arial;
+	background-color: grey;
+	padding: 8px 20px;
+	
+}
+
+.nav-links a:hover {
+	background-color: white;
+	color: grey;
+	transition: background-color 0.3s ease-in-out;
+	border-radius: 5px;
+}
+
+.nav-icon {
+	color: white;
+	text-shadow: 0 0 7px #fff 0 0 21px #ff00de;
+	margin-left: 10px;
+	font-size: 21px;
+	font-weight: bold;
+	background-color: grey;
+	border-radius: 50%;
+	transition: 300ms;
+	text-decoration: none;
+}
+
+.nav-icon:hover {
+	background-color: white;
+	color: grey;
+}
+
+#container-about {
+	height: auto;
+	width: 500px;
+	padding: 30px;
+	border-radius: 5px;
+	background-color: #463E3F;
+	margin-left: auto;
+	margin-right: auto;
+	justify-content: center;
+	margin-top: 10%;
+	box-shadow: 5px 5px 5px rgba(0,0,0,0.3);
+	text-align: center;
+	cursor: pointer;
+}
+
+#container-about:hover {
+	border-radius: 50px;
+	transition: border-radius 0.3s ease-in-out;
+}
+
+#container-about img {
+	height: 120px;
+	width: 120px;
+	border-radius: 50%;
+}
+
+#container-about table {
+	margin-top: 30px;
+	font-family: arial;
+	letter-spacing: 1px;
+	margin-left: auto;
+	margin-right: auto;
+	justify-content: center;
+	color: white;
+	display: flex;
+}
+
+#container-about button {
+	width: 150px;
+	height: 50px;
+	margin-top: 20px;
+	border-radius: 5px;
+	border: none;
+	padding: 5px;
+	box-shadow: 5px 5px 5px rgba(0,0,0,0.3);
+}
+
+#container-about button:hover {
+	background-color: #2D3436;
+	color: white;
+	transition: backround-color 0.3s ease-in-out;
+}
+
+#container-about p {
+	color: white;
+}
+
+#footer {
+	height: 0px;
+	width: 100%;
+	background-color: #81ECEC;
+	color: white;
+	margin-top: 11.1%;
+}
+
+#footer p {
+	font-family: arial;
+	text-align: center;
+	padding-top: 20px;
+}
